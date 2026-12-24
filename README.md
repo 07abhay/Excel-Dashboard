@@ -130,7 +130,7 @@ Through this project, I gained practical experience in:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/abhaykumar45-bit/Excel-Dashboard.git
+git clone https://github.com/https://github.com/07abhay/Excel-Dashboard.git
 ```
 
 ### Steps
@@ -154,7 +154,7 @@ I am passionate about Data Analytics and enjoy transforming raw data into meanin
 
 - 📧 **Email:** abhayganesh45@gmail.com
 - 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/abhay-kumar-323671453/)
-- 🐙 **GitHub:** [abhaykumar45-bit](https://github.com/abhaykumar45-bit)
+- 🐙 **GitHub:** [abhaykumar45-bit](https://github.com/https://github.com/07abhay)
 
 ---
 
